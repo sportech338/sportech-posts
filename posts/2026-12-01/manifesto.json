@@ -1,0 +1,86 @@
+[
+  {
+    "id": "story_10h",
+    "tipo": "story",
+    "hora": "10:00",
+    "legenda": "",
+    "media": [
+      "https://raw.githubusercontent.com/sportech338/sportech-posts/main/posts/2026-12-01/story_10h.png"
+    ],
+    "arquivos": [
+      "story_10h.png"
+    ]
+  },
+  {
+    "id": "story_12h",
+    "tipo": "story",
+    "hora": "12:00",
+    "legenda": "",
+    "media": [
+      "https://raw.githubusercontent.com/sportech338/sportech-posts/main/posts/2026-12-01/story_12h.png"
+    ],
+    "arquivos": [
+      "story_12h.png"
+    ]
+  },
+  {
+    "id": "story_18h",
+    "tipo": "story",
+    "hora": "18:00",
+    "legenda": "",
+    "media": [
+      "https://raw.githubusercontent.com/sportech338/sportech-posts/main/posts/2026-12-01/story_18h.png"
+    ],
+    "arquivos": [
+      "story_18h.png"
+    ]
+  },
+  {
+    "id": "feed_10h",
+    "tipo": "carrossel",
+    "hora": "10:00",
+    "legenda": "5 dicas para a bebida ficar gelada por mais tempo 🧊\n\nO verão começou e ninguém merece bebida quente no rolê. Anota aí:\n\n1️⃣ Coloque as bebidas já geladas\n2️⃣ Capriche no gelo ou nas placas térmicas\n3️⃣ Abra só quando precisar\n4️⃣ Mantenha a mochila fechada e em pé\n5️⃣ Deixe na sombra\n\nSalva para não esquecer 📌\n\nQual dica você já usa? Responde com o número 👇\n\n👉 Link na bio\n\n#coolerbag #sportech #dicas #bebidagelada #verao #praia #mochilatermica",
+    "media": [
+      "https://raw.githubusercontent.com/sportech338/sportech-posts/main/posts/2026-12-01/feed_10h_1.png",
+      "https://raw.githubusercontent.com/sportech338/sportech-posts/main/posts/2026-12-01/feed_10h_2.png",
+      "https://raw.githubusercontent.com/sportech338/sportech-posts/main/posts/2026-12-01/feed_10h_3.png",
+      "https://raw.githubusercontent.com/sportech338/sportech-posts/main/posts/2026-12-01/feed_10h_4.png",
+      "https://raw.githubusercontent.com/sportech338/sportech-posts/main/posts/2026-12-01/feed_10h_5.png",
+      "https://raw.githubusercontent.com/sportech338/sportech-posts/main/posts/2026-12-01/feed_10h_6.png",
+      "https://raw.githubusercontent.com/sportech338/sportech-posts/main/posts/2026-12-01/feed_10h_7.png"
+    ],
+    "arquivos": [
+      "feed_10h_1.png",
+      "feed_10h_2.png",
+      "feed_10h_3.png",
+      "feed_10h_4.png",
+      "feed_10h_5.png",
+      "feed_10h_6.png",
+      "feed_10h_7.png"
+    ]
+  },
+  {
+    "id": "feed_17h",
+    "tipo": "post",
+    "hora": "17:00",
+    "legenda": "Mãos livres para o guarda-sol, a cadeira e a canga ☀️\n\nA CoolerBag tem cara de mochila e um compartimento térmico por dentro.\n\n🎒 Vai nas costas, sem peso nas mãos\n🧊 Bebidas e gelo no compartimento térmico\n📱 Bolsos externos para celular e chaves\n\nPraia 🏖️ ou piscina 🏊? Responde com o emoji 👇\n\n👉 Link na bio, a partir de R$ 169,90 com frete grátis\n\n#coolerbag #sportech #verao #praia #piscina #maoslivres",
+    "media": [
+      "https://raw.githubusercontent.com/sportech338/sportech-posts/main/posts/2026-12-01/feed_17h.png"
+    ],
+    "arquivos": [
+      "feed_17h.png"
+    ]
+  },
+  {
+    "id": "feed_19h",
+    "tipo": "post",
+    "hora": "19:00",
+    "legenda": "Ainda carregando cooler pesado até a areia? 😅\n\nCom a CoolerBag, o peso vai nas costas e as mãos ficam livres.\n\n🎒 Visual de mochila comum\n🧊 Compartimento térmico para bebidas e alimentos\n💧 Revestimento interno que ajuda a segurar a água do gelo\n📏 Tamanhos de 18, 20 e 23 litros\n\nTime cooler 🧊 ou time mochila 🎒? Responde com o emoji 👇\n\n👉 Link na bio\n\n#coolerbag #sportech #mochilatermica #praia #verao #churrasco",
+    "media": [
+      "https://raw.githubusercontent.com/sportech338/sportech-posts/main/posts/2026-12-01/feed_19h.png"
+    ],
+    "arquivos": [
+      "feed_19h.png"
+    ]
+  }
+]

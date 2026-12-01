@@ -1,0 +1,136 @@
+{
+  "data": "2026-12-01",
+  "dia_tipo": "B",
+  "temas": [
+    "dezembro chegou: o verão começou",
+    "você sabia: 23L por só R$ 10 a mais",
+    "oferta: verão com frete grátis",
+    "5 dicas para a bebida ficar gelada por mais tempo (salvável)",
+    "mãos livres: praia ou piscina?",
+    "cooler pesado x CoolerBag nas costas"
+  ],
+  "publicacoes": [
+    {
+      "id": "story_10h",
+      "tipo": "story",
+      "hora": "10:00",
+      "layout": "story_foto",
+      "foto": "homem_mochila_sorrindo",
+      "foco": "25%",
+      "titulo": "Dezembro chegou!",
+      "destaque": "Bora pro verão ☀️",
+      "texto": "Praia, piscina e churrasco com a bebida gelada nas costas.",
+      "cta": "Link na bio 👆"
+    },
+    {
+      "id": "story_12h",
+      "tipo": "story",
+      "hora": "12:00",
+      "layout": "story_frase",
+      "foto": "interior_latas",
+      "titulo": "Você sabia?",
+      "destaque": "23L por só R$ 10 a mais",
+      "texto": "São 5 litros a mais que a 18L. Cabem de 19 a 22 latas.",
+      "cta": "Escolha o seu tamanho no link da bio 👆"
+    },
+    {
+      "id": "story_18h",
+      "tipo": "story",
+      "hora": "18:00",
+      "layout": "story_oferta",
+      "foto": "tres_cores_praia",
+      "foco": "50%",
+      "titulo": "Verão começou.",
+      "destaque": "Garanta a sua.",
+      "prefixo": "a partir de",
+      "preco": "169,90",
+      "chips": [
+        "Frete grátis",
+        "Até 12x",
+        "3% off no PIX"
+      ],
+      "cta": "Garanta a sua no link da bio 👆"
+    },
+    {
+      "id": "feed_10h",
+      "tipo": "carrossel",
+      "hora": "10:00",
+      "legenda": "5 dicas para a bebida ficar gelada por mais tempo 🧊\n\nO verão começou e ninguém merece bebida quente no rolê. Anota aí:\n\n1️⃣ Coloque as bebidas já geladas\n2️⃣ Capriche no gelo ou nas placas térmicas\n3️⃣ Abra só quando precisar\n4️⃣ Mantenha a mochila fechada e em pé\n5️⃣ Deixe na sombra\n\nSalva para não esquecer 📌\n\nQual dica você já usa? Responde com o número 👇\n\n👉 Link na bio\n\n#coolerbag #sportech #dicas #bebidagelada #verao #praia #mochilatermica",
+      "slides": [
+        {
+          "layout": "capa",
+          "foto": "gelo_caindo_mochila",
+          "foco": "40%",
+          "titulo": "5 dicas para a bebida",
+          "destaque": "gelar por mais tempo 🧊",
+          "texto": "Salva para não esquecer 📌"
+        },
+        {
+          "layout": "foto_numero",
+          "numero": 1,
+          "foto": "bebidas_gelo_close",
+          "titulo": "Já coloque gelada",
+          "texto": "Bebidas que entram geladas ficam frias por mais tempo."
+        },
+        {
+          "layout": "foto_numero",
+          "numero": 2,
+          "foto": "preta_limao_gelo",
+          "foco": "0%",
+          "titulo": "Capriche no gelo",
+          "texto": "Use gelo ou placas térmicas junto com as bebidas."
+        },
+        {
+          "layout": "foto_numero",
+          "numero": 3,
+          "foto": "interior_latas",
+          "titulo": "Abra só quando precisar",
+          "texto": "Cada vez que abre, o ar quente entra. Pegue tudo de uma vez."
+        },
+        {
+          "layout": "foto_numero",
+          "numero": 4,
+          "foto": "bolso_lateral_garrafa",
+          "titulo": "Fechada e em pé",
+          "texto": "Assim o gelo fica junto das bebidas e a água do gelo fica no fundo."
+        },
+        {
+          "layout": "foto_numero",
+          "numero": 5,
+          "foto": "homem_praia_costas",
+          "foco": "15%",
+          "titulo": "Fique na sombra",
+          "texto": "Debaixo do guarda-sol, a mochila esquenta bem menos."
+        },
+        {
+          "layout": "cta",
+          "titulo": "Salva para não esquecer 📌",
+          "destaque": "Qual dica você já usa?"
+        }
+      ]
+    },
+    {
+      "id": "feed_17h",
+      "tipo": "post",
+      "hora": "17:00",
+      "layout": "post_foto",
+      "foto": "homem_praia_costas",
+      "foco": "30%",
+      "titulo": "Mãos livres no verão.",
+      "destaque": "Praia 🏖️ ou piscina 🏊?",
+      "texto": "A CoolerBag vai nas costas e leva a bebida gelada para o rolê.",
+      "legenda": "Mãos livres para o guarda-sol, a cadeira e a canga ☀️\n\nA CoolerBag tem cara de mochila e um compartimento térmico por dentro.\n\n🎒 Vai nas costas, sem peso nas mãos\n🧊 Bebidas e gelo no compartimento térmico\n📱 Bolsos externos para celular e chaves\n\nPraia 🏖️ ou piscina 🏊? Responde com o emoji 👇\n\n👉 Link na bio, a partir de R$ 169,90 com frete grátis\n\n#coolerbag #sportech #verao #praia #piscina #maoslivres"
+    },
+    {
+      "id": "feed_19h",
+      "tipo": "post",
+      "hora": "19:00",
+      "layout": "post_frase",
+      "foto": "homem_cooler_pesado",
+      "titulo": "Ainda carregando assim? 😅",
+      "destaque": "Cooler 🧊 ou mochila 🎒?",
+      "texto": "Com a CoolerBag, a bebida gelada vai nas costas e as mãos ficam livres.",
+      "legenda": "Ainda carregando cooler pesado até a areia? 😅\n\nCom a CoolerBag, o peso vai nas costas e as mãos ficam livres.\n\n🎒 Visual de mochila comum\n🧊 Compartimento térmico para bebidas e alimentos\n💧 Revestimento interno que ajuda a segurar a água do gelo\n📏 Tamanhos de 18, 20 e 23 litros\n\nTime cooler 🧊 ou time mochila 🎒? Responde com o emoji 👇\n\n👉 Link na bio\n\n#coolerbag #sportech #mochilatermica #praia #verao #churrasco"
+    }
+  ]
+}
