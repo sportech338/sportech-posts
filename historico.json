@@ -378,6 +378,60 @@
           "metricool_id": 449100448
         }
       ]
+    },
+    {
+      "data": "2026-12-02",
+      "dia_tipo": "A",
+      "publicacoes": [
+        {
+          "hora": "10:00",
+          "tipo": "story",
+          "layout": "story_frase",
+          "tema": "bolsos: celular, chaves e garrafinha no lugar",
+          "foto": "bolso_lateral_garrafa",
+          "metricool_id": 450694582
+        },
+        {
+          "hora": "12:00",
+          "tipo": "story",
+          "layout": "story_foto",
+          "tema": "FAQ: posso colocar gelo?",
+          "foto": "gelo_caindo_mochila",
+          "metricool_id": 450694609
+        },
+        {
+          "hora": "18:00",
+          "tipo": "story",
+          "layout": "story_oferta",
+          "tema": "oferta: 3% off no Pix",
+          "foto": "cooler_vs_coolerbag_praia",
+          "metricool_id": 450694658
+        },
+        {
+          "hora": "10:00",
+          "tipo": "carrossel",
+          "layout": "capa+tamanhos+foto_tag+texto+cta",
+          "tema": "qual tamanho é o seu: 18, 20 ou 23L (salvável)",
+          "foto": "interior_latas",
+          "metricool_id": 450694243
+        },
+        {
+          "hora": "17:00",
+          "tipo": "post",
+          "layout": "post_foto",
+          "tema": "por fora mochila, por dentro térmica: qual cor?",
+          "foto": "homem_mochila_sorrindo",
+          "metricool_id": 450694631
+        },
+        {
+          "hora": "19:00",
+          "tipo": "carrossel",
+          "layout": "capa+foto_tag+texto+cta",
+          "tema": "checklist do churrasco de fim de ano (salvável)",
+          "foto": "preta_limao_gelo",
+          "metricool_id": 450694695
+        }
+      ]
     }
   ]
 }
