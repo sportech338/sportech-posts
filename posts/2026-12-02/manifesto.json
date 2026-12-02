@@ -1,0 +1,92 @@
+[
+  {
+    "id": "story_10h",
+    "tipo": "story",
+    "hora": "10:00",
+    "legenda": "",
+    "media": [
+      "https://raw.githubusercontent.com/sportech338/sportech-posts/main/posts/2026-12-02/story_10h.png"
+    ],
+    "arquivos": [
+      "story_10h.png"
+    ]
+  },
+  {
+    "id": "story_12h",
+    "tipo": "story",
+    "hora": "12:00",
+    "legenda": "",
+    "media": [
+      "https://raw.githubusercontent.com/sportech338/sportech-posts/main/posts/2026-12-02/story_12h.png"
+    ],
+    "arquivos": [
+      "story_12h.png"
+    ]
+  },
+  {
+    "id": "story_18h",
+    "tipo": "story",
+    "hora": "18:00",
+    "legenda": "",
+    "media": [
+      "https://raw.githubusercontent.com/sportech338/sportech-posts/main/posts/2026-12-02/story_18h.png"
+    ],
+    "arquivos": [
+      "story_18h.png"
+    ]
+  },
+  {
+    "id": "feed_10h",
+    "tipo": "carrossel",
+    "hora": "10:00",
+    "legenda": "18, 20 ou 23 litros: qual CoolerBag é a sua? 🎒\n\nAntes de escolher, olha quanto cabe em cada uma:\n\n🧊 18L: de 12 a 15 latas, por R$ 169,90\n🧊 20L: de 16 a 18 latas, por R$ 174,90\n🧊 23L: de 19 a 22 latas, por R$ 179,90\n\nVocê sabia? A 23L tem 5 litros a mais que a 18L por só R$ 10 a mais.\n\nSalva para não esquecer 📌\n\nQual é a sua? Responde 18, 20 ou 23 👇\n\n👉 Link na bio, com frete grátis para todo o Brasil\n\n*Estimativa com latas de 350 ml. Gelo e outros itens ocupam espaço.\n\n#coolerbag #sportech #mochilatermica #verao #praia #churrasco",
+    "media": [
+      "https://raw.githubusercontent.com/sportech338/sportech-posts/main/posts/2026-12-02/feed_10h_1.png",
+      "https://raw.githubusercontent.com/sportech338/sportech-posts/main/posts/2026-12-02/feed_10h_2.png",
+      "https://raw.githubusercontent.com/sportech338/sportech-posts/main/posts/2026-12-02/feed_10h_3.png",
+      "https://raw.githubusercontent.com/sportech338/sportech-posts/main/posts/2026-12-02/feed_10h_4.png",
+      "https://raw.githubusercontent.com/sportech338/sportech-posts/main/posts/2026-12-02/feed_10h_5.png"
+    ],
+    "arquivos": [
+      "feed_10h_1.png",
+      "feed_10h_2.png",
+      "feed_10h_3.png",
+      "feed_10h_4.png",
+      "feed_10h_5.png"
+    ]
+  },
+  {
+    "id": "feed_17h",
+    "tipo": "post",
+    "hora": "17:00",
+    "legenda": "Por fora, cara de mochila. Por dentro, bebida gelada 🧊\n\nA CoolerBag vai nas costas e ninguém diz que tem um compartimento térmico ali dentro.\n\n🎒 Visual de mochila comum, com faixa laranja na frente\n🧊 Compartimento térmico para bebidas e alimentos\n🍶 Bolsos laterais de tela para garrafinhas\n\nPreta ⚫, azul 🔵 ou cinza 🩶? Responde com a sua cor 👇\n\n👉 Link na bio\n\n#coolerbag #sportech #mochilatermica #verao #praia #role",
+    "media": [
+      "https://raw.githubusercontent.com/sportech338/sportech-posts/main/posts/2026-12-02/feed_17h.png"
+    ],
+    "arquivos": [
+      "feed_17h.png"
+    ]
+  },
+  {
+    "id": "feed_19h",
+    "tipo": "carrossel",
+    "hora": "19:00",
+    "legenda": "Checklist do churrasco de fim de ano 🔥\n\nDezembro é mês de confraternização. Antes de sair, confere:\n\n✅ Bebidas que já saem geladas de casa\n✅ Gelo ou placas térmicas\n✅ Lanches e petiscos em embalagens fechadas\n✅ Garrafinha de água no bolso lateral\n✅ Celular e chaves no bolso externo\n\nTudo isso na CoolerBag, nas costas e com as mãos livres para a travessa 😄\n\nSalva para não esquecer 📌\n\nCarne 🥩 ou frango 🍗? Responde com o emoji 👇\n\n👉 Link na bio\n\n#coolerbag #sportech #churrasco #fimdeano #checklist #verao #mochilatermica",
+    "media": [
+      "https://raw.githubusercontent.com/sportech338/sportech-posts/main/posts/2026-12-02/feed_19h_1.png",
+      "https://raw.githubusercontent.com/sportech338/sportech-posts/main/posts/2026-12-02/feed_19h_2.png",
+      "https://raw.githubusercontent.com/sportech338/sportech-posts/main/posts/2026-12-02/feed_19h_3.png",
+      "https://raw.githubusercontent.com/sportech338/sportech-posts/main/posts/2026-12-02/feed_19h_4.png",
+      "https://raw.githubusercontent.com/sportech338/sportech-posts/main/posts/2026-12-02/feed_19h_5.png",
+      "https://raw.githubusercontent.com/sportech338/sportech-posts/main/posts/2026-12-02/feed_19h_6.png"
+    ],
+    "arquivos": [
+      "feed_19h_1.png",
+      "feed_19h_2.png",
+      "feed_19h_3.png",
+      "feed_19h_4.png",
+      "feed_19h_5.png",
+      "feed_19h_6.png"
+    ]
+  }
+]

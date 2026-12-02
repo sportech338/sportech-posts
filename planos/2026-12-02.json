@@ -1,0 +1,157 @@
+{
+  "data": "2026-12-02",
+  "dia_tipo": "A",
+  "temas": [
+    "bolsos: celular, chaves e garrafinha no lugar",
+    "FAQ: posso colocar gelo?",
+    "oferta: 3% off no Pix",
+    "qual tamanho é o seu: 18, 20 ou 23L (salvável)",
+    "por fora mochila, por dentro térmica: qual cor?",
+    "checklist do churrasco de fim de ano (salvável)"
+  ],
+  "publicacoes": [
+    {
+      "id": "story_10h",
+      "tipo": "story",
+      "hora": "10:00",
+      "layout": "story_frase",
+      "foto": "bolso_lateral_garrafa",
+      "titulo": "Tudo no lugar.",
+      "destaque": "Nada nas mãos 🙌",
+      "texto": "Bolsos externos para celular e chaves. Garrafinha no bolso lateral.",
+      "cta": "Link na bio 👆"
+    },
+    {
+      "id": "story_12h",
+      "tipo": "story",
+      "hora": "12:00",
+      "layout": "story_foto",
+      "foto": "gelo_caindo_mochila",
+      "foco": "40%",
+      "titulo": "Posso colocar gelo?",
+      "destaque": "Pode sim! 🧊",
+      "texto": "O revestimento interno impermeável ajuda a segurar a água do gelo.",
+      "cta": "Garanta a sua no link da bio 👆"
+    },
+    {
+      "id": "story_18h",
+      "tipo": "story",
+      "hora": "18:00",
+      "layout": "story_oferta",
+      "foto": "cooler_vs_coolerbag_praia",
+      "foco": "50%",
+      "titulo": "Pagando no Pix?",
+      "destaque": "Tem 3% off.",
+      "prefixo": "a partir de",
+      "preco": "169,90",
+      "chips": [
+        "3% off no PIX",
+        "Frete grátis",
+        "Até 12x"
+      ],
+      "cta": "Link na bio 👆"
+    },
+    {
+      "id": "feed_10h",
+      "tipo": "carrossel",
+      "hora": "10:00",
+      "legenda": "18, 20 ou 23 litros: qual CoolerBag é a sua? 🎒\n\nAntes de escolher, olha quanto cabe em cada uma:\n\n🧊 18L: de 12 a 15 latas, por R$ 169,90\n🧊 20L: de 16 a 18 latas, por R$ 174,90\n🧊 23L: de 19 a 22 latas, por R$ 179,90\n\nVocê sabia? A 23L tem 5 litros a mais que a 18L por só R$ 10 a mais.\n\nSalva para não esquecer 📌\n\nQual é a sua? Responde 18, 20 ou 23 👇\n\n👉 Link na bio, com frete grátis para todo o Brasil\n\n*Estimativa com latas de 350 ml. Gelo e outros itens ocupam espaço.\n\n#coolerbag #sportech #mochilatermica #verao #praia #churrasco",
+      "slides": [
+        {
+          "layout": "capa",
+          "foto": "interior_latas",
+          "foco": "40%",
+          "titulo": "Quantas latas cabem?",
+          "destaque": "18, 20 ou 23L 🧊",
+          "texto": "Salva para não esquecer 📌"
+        },
+        {
+          "layout": "tamanhos",
+          "titulo": "Quanto cabe",
+          "destaque": "em cada uma",
+          "texto": "Capacidade e preço lado a lado."
+        },
+        {
+          "layout": "foto_tag",
+          "foto": "bebidas_gelo_close",
+          "tag": "VOCÊ SABIA?",
+          "titulo": "23L por só R$ 10 a mais",
+          "texto": "São 5 litros a mais que a 18L: de R$ 169,90 para R$ 179,90."
+        },
+        {
+          "layout": "texto",
+          "fundo": "claro",
+          "titulo": "E aí, qual é a sua?",
+          "destaque": "18, 20 ou 23?",
+          "texto": "Responde com o número nos comentários 👇"
+        },
+        {
+          "layout": "cta",
+          "titulo": "Salva para não esquecer 📌",
+          "destaque": "Qual é a sua: 18, 20 ou 23?"
+        }
+      ]
+    },
+    {
+      "id": "feed_17h",
+      "tipo": "post",
+      "hora": "17:00",
+      "layout": "post_foto",
+      "foto": "homem_mochila_sorrindo",
+      "foco": "20%",
+      "titulo": "Por fora, mochila.",
+      "destaque": "Por dentro, térmica 🧊",
+      "texto": "Preta, azul ou cinza? Responde com a sua cor 👇",
+      "legenda": "Por fora, cara de mochila. Por dentro, bebida gelada 🧊\n\nA CoolerBag vai nas costas e ninguém diz que tem um compartimento térmico ali dentro.\n\n🎒 Visual de mochila comum, com faixa laranja na frente\n🧊 Compartimento térmico para bebidas e alimentos\n🍶 Bolsos laterais de tela para garrafinhas\n\nPreta ⚫, azul 🔵 ou cinza 🩶? Responde com a sua cor 👇\n\n👉 Link na bio\n\n#coolerbag #sportech #mochilatermica #verao #praia #role"
+    },
+    {
+      "id": "feed_19h",
+      "tipo": "carrossel",
+      "hora": "19:00",
+      "legenda": "Checklist do churrasco de fim de ano 🔥\n\nDezembro é mês de confraternização. Antes de sair, confere:\n\n✅ Bebidas que já saem geladas de casa\n✅ Gelo ou placas térmicas\n✅ Lanches e petiscos em embalagens fechadas\n✅ Garrafinha de água no bolso lateral\n✅ Celular e chaves no bolso externo\n\nTudo isso na CoolerBag, nas costas e com as mãos livres para a travessa 😄\n\nSalva para não esquecer 📌\n\nCarne 🥩 ou frango 🍗? Responde com o emoji 👇\n\n👉 Link na bio\n\n#coolerbag #sportech #churrasco #fimdeano #checklist #verao #mochilatermica",
+      "slides": [
+        {
+          "layout": "capa",
+          "foto": "preta_limao_gelo",
+          "foco": "30%",
+          "titulo": "Checklist do churrasco",
+          "destaque": "de fim de ano 🔥",
+          "texto": "Salva para não esquecer 📌"
+        },
+        {
+          "layout": "foto_tag",
+          "foto": "bebidas_gelo_close",
+          "tag": "✅ BEBIDAS",
+          "titulo": "Já saia com elas geladas",
+          "texto": "Refri, água ou cerveja: quem entra gelada fica fria por mais tempo."
+        },
+        {
+          "layout": "foto_tag",
+          "foto": "interior_latas",
+          "tag": "✅ GELO",
+          "titulo": "Gelo ou placas térmicas",
+          "texto": "Distribua entre as bebidas e mantenha a mochila fechada."
+        },
+        {
+          "layout": "foto_tag",
+          "foto": "bolso_lateral_garrafa",
+          "tag": "✅ ÁGUA",
+          "titulo": "Garrafinha no bolso lateral",
+          "texto": "Hidratação no jeito, sem abrir o compartimento térmico."
+        },
+        {
+          "layout": "texto",
+          "fundo": "escuro",
+          "titulo": "Não esqueça também",
+          "destaque": "Petiscos, celular e chaves",
+          "texto": "Lanches em embalagens fechadas. Celular e chaves nos bolsos externos."
+        },
+        {
+          "layout": "cta",
+          "titulo": "Salva para não esquecer 📌",
+          "destaque": "Carne 🥩 ou frango 🍗?"
+        }
+      ]
+    }
+  ]
+}
