@@ -1,0 +1,178 @@
+{
+  "data": "2026-12-08",
+  "dia_tipo": "A",
+  "temas": [
+    "férias começando: larga esse cooler pesado",
+    "presente de Natal: qual cor?",
+    "oferta: frete grátis e até 12x",
+    "checklist da praia nas férias (salvável)",
+    "réveillon na praia: mãos livres na virada",
+    "perguntas frequentes: gelo, lanche, limpeza e o que vem na caixa (salvável)"
+  ],
+  "publicacoes": [
+    {
+      "id": "story_10h",
+      "tipo": "story",
+      "hora": "10:00",
+      "layout": "story_frase",
+      "foto": "homem_cooler_pesado",
+      "foco": "60%",
+      "titulo": "Férias chegando?",
+      "destaque": "Larga esse cooler 😅",
+      "texto": "Com a CoolerBag, o peso vai nas costas e as mãos ficam livres.",
+      "cta": "Link na bio 👆"
+    },
+    {
+      "id": "story_12h",
+      "tipo": "story",
+      "hora": "12:00",
+      "layout": "story_cores",
+      "titulo": "Presente de Natal?",
+      "destaque": "Escolhe a cor 🎁",
+      "subtitulos": [
+        "a clássica",
+        "cara de verão",
+        "discreta e elegante"
+      ],
+      "cta": "Escolha a sua no link da bio 👆"
+    },
+    {
+      "id": "story_18h",
+      "tipo": "story",
+      "hora": "18:00",
+      "layout": "story_oferta",
+      "foto": "preta_limao_gelo",
+      "foco": "40%",
+      "titulo": "Frete grátis",
+      "destaque": "pro Brasil todo 🚚",
+      "prefixo": "a partir de",
+      "preco": "169,90",
+      "chips": [
+        "Frete grátis",
+        "Até 12x",
+        "3% off no PIX"
+      ],
+      "cta": "Garanta a sua no link da bio 👆"
+    },
+    {
+      "id": "feed_10h",
+      "tipo": "carrossel",
+      "hora": "10:00",
+      "legenda": "Checklist da praia nas férias ☀️\n\nAntes de sair de casa, confere se está tudo na mochila:\n\n1️⃣ Bebidas que já saem geladas\n2️⃣ Gelo ou placas térmicas\n3️⃣ Garrafinha de água no bolso lateral\n4️⃣ Celular e chaves no bolso externo\n5️⃣ Lanches em embalagens fechadas\n\nTudo na CoolerBag, nas costas, e as mãos livres para o guarda-sol e a cadeira 🏖️\n\nSalva para não esquecer 📌\n\nQual item você sempre esquece? Responde com o número 👇\n\n👉 Link na bio\n\n#coolerbag #sportech #praia #ferias #checklist #verao #mochilatermica",
+      "slides": [
+        {
+          "layout": "capa",
+          "foto": "tres_cores_praia",
+          "foco": "50%",
+          "titulo": "Checklist da praia",
+          "destaque": "nas férias ☀️",
+          "texto": "Salva para não esquecer 📌"
+        },
+        {
+          "layout": "foto_numero",
+          "numero": 1,
+          "foto": "bebidas_gelo_close",
+          "titulo": "Bebidas já geladas",
+          "texto": "Refri, água ou cerveja: quem entra gelada fica fria por mais tempo."
+        },
+        {
+          "layout": "foto_numero",
+          "numero": 2,
+          "foto": "gelo_caindo_mochila",
+          "foco": "40%",
+          "titulo": "Gelo ou placas térmicas",
+          "texto": "Distribua entre as bebidas e mantenha a mochila fechada."
+        },
+        {
+          "layout": "foto_numero",
+          "numero": 3,
+          "foto": "bolso_lateral_garrafa",
+          "titulo": "Garrafinha no bolso lateral",
+          "texto": "Água sempre à mão, sem abrir o compartimento térmico."
+        },
+        {
+          "layout": "foto_numero",
+          "numero": 4,
+          "foto": "homem_mochila_sorrindo",
+          "foco": "20%",
+          "titulo": "Celular e chaves no bolso",
+          "texto": "Os bolsos externos guardam o que é pequeno. Mãos livres na areia."
+        },
+        {
+          "layout": "texto",
+          "fundo": "claro",
+          "titulo": "Não esqueça também",
+          "destaque": "Lanche bem fechado 🥪",
+          "texto": "Lanches em embalagens fechadas vão junto no compartimento térmico."
+        },
+        {
+          "layout": "cta",
+          "titulo": "Salva para não esquecer 📌",
+          "destaque": "Qual item você sempre esquece?"
+        }
+      ]
+    },
+    {
+      "id": "feed_17h",
+      "tipo": "post",
+      "hora": "17:00",
+      "layout": "post_foto",
+      "foto": "homem_praia_costas",
+      "foco": "15%",
+      "titulo": "Réveillon na praia?",
+      "destaque": "Mãos livres na virada 🎆",
+      "texto": "Branco 🤍 ou colorido 🌈? Responde com o emoji 👇",
+      "legenda": "Réveillon na praia pede mãos livres 🎆\n\nA CoolerBag vai nas costas e leva as bebidas da virada gelando no compartimento térmico.\n\n🎒 Cara de mochila comum, sem peso nas mãos\n🧊 Compartimento térmico para bebidas e alimentos\n📱 Bolsos externos para celular e chaves\n\nE na virada, você vai de branco 🤍 ou colorido 🌈? Responde com o emoji 👇\n\n👉 Link na bio, a partir de R$ 169,90 com frete grátis\n\n#coolerbag #sportech #reveillon #praia #fimdeano #verao #mochilatermica"
+    },
+    {
+      "id": "feed_19h",
+      "tipo": "carrossel",
+      "hora": "19:00",
+      "legenda": "4 perguntas que todo mundo faz sobre a CoolerBag 🤔\n\n🧊 Posso usar gelo? Pode! O revestimento interno impermeável ajuda a segurar a água do gelo.\n🥪 Lanche pode? Pode, em embalagens fechadas.\n🧽 Como limpar? Por dentro, seque bem depois do uso. Por fora, pano úmido.\n📦 O que vem na caixa? A mochila CoolerBag. Bebidas e gelo ficam por sua conta 😄\n\nSalva para não esquecer 📌\n\nFicou alguma dúvida? Manda nos comentários 👇\n\n👉 Link na bio\n\n#coolerbag #sportech #mochilatermica #duvidas #verao #praia",
+      "slides": [
+        {
+          "layout": "capa",
+          "foto": "gelo_caindo_mochila",
+          "foco": "40%",
+          "titulo": "4 perguntas que",
+          "destaque": "todo mundo faz 🤔",
+          "texto": "Salva para não esquecer 📌"
+        },
+        {
+          "layout": "foto_tag",
+          "foto": "interior_latas",
+          "tag": "🧊 POSSO USAR GELO?",
+          "titulo": "Pode sim!",
+          "texto": "O revestimento interno impermeável ajuda a segurar a água do gelo."
+        },
+        {
+          "layout": "foto_tag",
+          "foto": "preta_limao_gelo",
+          "foco": "30%",
+          "tag": "🥪 LANCHE PODE?",
+          "titulo": "Pode, bem fechado",
+          "texto": "Lanches em embalagens fechadas vão junto com as bebidas."
+        },
+        {
+          "layout": "texto",
+          "fundo": "escuro",
+          "titulo": "Como limpar?",
+          "destaque": "Seque bem por dentro",
+          "texto": "Depois do uso, seque a parte interna. Por fora, pano úmido."
+        },
+        {
+          "layout": "texto",
+          "fundo": "claro",
+          "titulo": "O que vem na caixa?",
+          "destaque": "A mochila CoolerBag 🎒",
+          "texto": "Bebidas e gelo ficam por sua conta 😄"
+        },
+        {
+          "layout": "cta",
+          "titulo": "Salva para não esquecer 📌",
+          "destaque": "Ficou dúvida? Comenta 👇"
+        }
+      ]
+    }
+  ]
+}

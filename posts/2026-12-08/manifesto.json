@@ -1,0 +1,96 @@
+[
+  {
+    "id": "story_10h",
+    "tipo": "story",
+    "hora": "10:00",
+    "legenda": "",
+    "media": [
+      "https://raw.githubusercontent.com/sportech338/sportech-posts/main/posts/2026-12-08/story_10h.png"
+    ],
+    "arquivos": [
+      "story_10h.png"
+    ]
+  },
+  {
+    "id": "story_12h",
+    "tipo": "story",
+    "hora": "12:00",
+    "legenda": "",
+    "media": [
+      "https://raw.githubusercontent.com/sportech338/sportech-posts/main/posts/2026-12-08/story_12h.png"
+    ],
+    "arquivos": [
+      "story_12h.png"
+    ]
+  },
+  {
+    "id": "story_18h",
+    "tipo": "story",
+    "hora": "18:00",
+    "legenda": "",
+    "media": [
+      "https://raw.githubusercontent.com/sportech338/sportech-posts/main/posts/2026-12-08/story_18h.png"
+    ],
+    "arquivos": [
+      "story_18h.png"
+    ]
+  },
+  {
+    "id": "feed_10h",
+    "tipo": "carrossel",
+    "hora": "10:00",
+    "legenda": "Checklist da praia nas férias ☀️\n\nAntes de sair de casa, confere se está tudo na mochila:\n\n1️⃣ Bebidas que já saem geladas\n2️⃣ Gelo ou placas térmicas\n3️⃣ Garrafinha de água no bolso lateral\n4️⃣ Celular e chaves no bolso externo\n5️⃣ Lanches em embalagens fechadas\n\nTudo na CoolerBag, nas costas, e as mãos livres para o guarda-sol e a cadeira 🏖️\n\nSalva para não esquecer 📌\n\nQual item você sempre esquece? Responde com o número 👇\n\n👉 Link na bio\n\n#coolerbag #sportech #praia #ferias #checklist #verao #mochilatermica",
+    "media": [
+      "https://raw.githubusercontent.com/sportech338/sportech-posts/main/posts/2026-12-08/feed_10h_1.png",
+      "https://raw.githubusercontent.com/sportech338/sportech-posts/main/posts/2026-12-08/feed_10h_2.png",
+      "https://raw.githubusercontent.com/sportech338/sportech-posts/main/posts/2026-12-08/feed_10h_3.png",
+      "https://raw.githubusercontent.com/sportech338/sportech-posts/main/posts/2026-12-08/feed_10h_4.png",
+      "https://raw.githubusercontent.com/sportech338/sportech-posts/main/posts/2026-12-08/feed_10h_5.png",
+      "https://raw.githubusercontent.com/sportech338/sportech-posts/main/posts/2026-12-08/feed_10h_6.png",
+      "https://raw.githubusercontent.com/sportech338/sportech-posts/main/posts/2026-12-08/feed_10h_7.png"
+    ],
+    "arquivos": [
+      "feed_10h_1.png",
+      "feed_10h_2.png",
+      "feed_10h_3.png",
+      "feed_10h_4.png",
+      "feed_10h_5.png",
+      "feed_10h_6.png",
+      "feed_10h_7.png"
+    ]
+  },
+  {
+    "id": "feed_17h",
+    "tipo": "post",
+    "hora": "17:00",
+    "legenda": "Réveillon na praia pede mãos livres 🎆\n\nA CoolerBag vai nas costas e leva as bebidas da virada gelando no compartimento térmico.\n\n🎒 Cara de mochila comum, sem peso nas mãos\n🧊 Compartimento térmico para bebidas e alimentos\n📱 Bolsos externos para celular e chaves\n\nE na virada, você vai de branco 🤍 ou colorido 🌈? Responde com o emoji 👇\n\n👉 Link na bio, a partir de R$ 169,90 com frete grátis\n\n#coolerbag #sportech #reveillon #praia #fimdeano #verao #mochilatermica",
+    "media": [
+      "https://raw.githubusercontent.com/sportech338/sportech-posts/main/posts/2026-12-08/feed_17h.png"
+    ],
+    "arquivos": [
+      "feed_17h.png"
+    ]
+  },
+  {
+    "id": "feed_19h",
+    "tipo": "carrossel",
+    "hora": "19:00",
+    "legenda": "4 perguntas que todo mundo faz sobre a CoolerBag 🤔\n\n🧊 Posso usar gelo? Pode! O revestimento interno impermeável ajuda a segurar a água do gelo.\n🥪 Lanche pode? Pode, em embalagens fechadas.\n🧽 Como limpar? Por dentro, seque bem depois do uso. Por fora, pano úmido.\n📦 O que vem na caixa? A mochila CoolerBag. Bebidas e gelo ficam por sua conta 😄\n\nSalva para não esquecer 📌\n\nFicou alguma dúvida? Manda nos comentários 👇\n\n👉 Link na bio\n\n#coolerbag #sportech #mochilatermica #duvidas #verao #praia",
+    "media": [
+      "https://raw.githubusercontent.com/sportech338/sportech-posts/main/posts/2026-12-08/feed_19h_1.png",
+      "https://raw.githubusercontent.com/sportech338/sportech-posts/main/posts/2026-12-08/feed_19h_2.png",
+      "https://raw.githubusercontent.com/sportech338/sportech-posts/main/posts/2026-12-08/feed_19h_3.png",
+      "https://raw.githubusercontent.com/sportech338/sportech-posts/main/posts/2026-12-08/feed_19h_4.png",
+      "https://raw.githubusercontent.com/sportech338/sportech-posts/main/posts/2026-12-08/feed_19h_5.png",
+      "https://raw.githubusercontent.com/sportech338/sportech-posts/main/posts/2026-12-08/feed_19h_6.png"
+    ],
+    "arquivos": [
+      "feed_19h_1.png",
+      "feed_19h_2.png",
+      "feed_19h_3.png",
+      "feed_19h_4.png",
+      "feed_19h_5.png",
+      "feed_19h_6.png"
+    ]
+  }
+]
