@@ -432,6 +432,60 @@
           "metricool_id": 450694695
         }
       ]
+    },
+    {
+      "data": "2026-12-08",
+      "dia_tipo": "A",
+      "publicacoes": [
+        {
+          "hora": "10:00",
+          "tipo": "story",
+          "layout": "story_frase",
+          "tema": "férias começando: larga esse cooler pesado",
+          "foto": "homem_cooler_pesado",
+          "metricool_id": 459053635
+        },
+        {
+          "hora": "12:00",
+          "tipo": "story",
+          "layout": "story_cores",
+          "tema": "presente de Natal: qual cor?",
+          "foto": "preta/azul/cinza_fundo_branco",
+          "metricool_id": 459053655
+        },
+        {
+          "hora": "18:00",
+          "tipo": "story",
+          "layout": "story_oferta",
+          "tema": "oferta: frete grátis e até 12x",
+          "foto": "preta_limao_gelo",
+          "metricool_id": 459053689
+        },
+        {
+          "hora": "10:00",
+          "tipo": "carrossel",
+          "layout": "capa+foto_numero+texto+cta",
+          "tema": "checklist da praia nas férias (salvável)",
+          "foto": "tres_cores_praia",
+          "metricool_id": 459053363
+        },
+        {
+          "hora": "17:00",
+          "tipo": "post",
+          "layout": "post_foto",
+          "tema": "réveillon na praia: mãos livres na virada",
+          "foto": "homem_praia_costas",
+          "metricool_id": 459053667
+        },
+        {
+          "hora": "19:00",
+          "tipo": "carrossel",
+          "layout": "capa+foto_tag+texto+cta",
+          "tema": "perguntas frequentes: gelo, lanche, limpeza, o que vem na caixa (salvável)",
+          "foto": "gelo_caindo_mochila",
+          "metricool_id": 459053724
+        }
+      ]
     }
   ]
 }
