@@ -486,6 +486,60 @@
           "metricool_id": 459053724
         }
       ]
+    },
+    {
+      "data": "2026-12-10",
+      "dia_tipo": "A",
+      "publicacoes": [
+        {
+          "hora": "10:00",
+          "tipo": "story",
+          "layout": "story_foto",
+          "tema": "fim de semana chegando: já separou o gelo?",
+          "foto": "gelo_caindo_mochila",
+          "metricool_id": 462116030
+        },
+        {
+          "hora": "12:00",
+          "tipo": "story",
+          "layout": "story_frase",
+          "tema": "prova social: nota 5,0 com 75 avaliações",
+          "foto": "interior_latas",
+          "metricool_id": 462116065
+        },
+        {
+          "hora": "18:00",
+          "tipo": "story",
+          "layout": "story_oferta",
+          "tema": "oferta: 23L de R$ 229,90 por R$ 179,90 (22% off)",
+          "foto": "tres_cores_praia",
+          "metricool_id": 462116261
+        },
+        {
+          "hora": "10:00",
+          "tipo": "carrossel",
+          "layout": "capa+foto_tag+texto+cta",
+          "tema": "cooler tradicional x CoolerBag: o comparativo (salvável)",
+          "foto": "cooler_vs_coolerbag_praia",
+          "metricool_id": 462115710
+        },
+        {
+          "hora": "17:00",
+          "tipo": "post",
+          "layout": "post_foto",
+          "tema": "presente de Natal que vai pra todo rolê",
+          "foto": "homem_mochila_sorrindo",
+          "metricool_id": 462116223
+        },
+        {
+          "hora": "19:00",
+          "tipo": "carrossel",
+          "layout": "capa+foto_numero+texto+cta",
+          "tema": "5 rolês de verão para levar a CoolerBag (salvável)",
+          "foto": "bebidas_gelo_close",
+          "metricool_id": 462116304
+        }
+      ]
     }
   ]
 }
