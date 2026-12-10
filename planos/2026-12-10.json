@@ -1,0 +1,176 @@
+{
+  "data": "2026-12-10",
+  "dia_tipo": "A",
+  "temas": [
+    "fim de semana chegando: já separou o gelo?",
+    "prova social: nota 5,0 com 75 avaliações",
+    "oferta: 23L de R$ 229,90 por R$ 179,90",
+    "cooler tradicional x CoolerBag: o comparativo (salvável)",
+    "presente de Natal que vai pra todo rolê",
+    "5 rolês de verão para levar a CoolerBag (salvável)"
+  ],
+  "publicacoes": [
+    {
+      "id": "story_10h",
+      "tipo": "story",
+      "hora": "10:00",
+      "layout": "story_foto",
+      "foto": "gelo_caindo_mochila",
+      "foco": "35%",
+      "titulo": "Fim de semana chegando",
+      "destaque": "Já separou o gelo? 🧊",
+      "texto": "Bebidas geladas na mochila, peso nas costas e mãos livres pro rolê.",
+      "cta": "Link na bio 👆"
+    },
+    {
+      "id": "story_12h",
+      "tipo": "story",
+      "hora": "12:00",
+      "layout": "story_frase",
+      "foto": "interior_latas",
+      "titulo": "Nota 5,0 ⭐",
+      "destaque": "com 75 avaliações",
+      "texto": "É a nota da CoolerBag na nossa loja. Vem ver por quê.",
+      "cta": "Confira no link da bio 👆"
+    },
+    {
+      "id": "story_18h",
+      "tipo": "story",
+      "hora": "18:00",
+      "layout": "story_oferta",
+      "foto": "tres_cores_praia",
+      "foco": "50%",
+      "titulo": "23L com 22% off",
+      "destaque": "R$ 50 a menos 🔥",
+      "prefixo": "de R$ 229,90 por",
+      "preco": "179,90",
+      "chips": [
+        "Frete grátis",
+        "Até 12x",
+        "3% off no PIX"
+      ],
+      "cta": "Garanta a sua no link da bio 👆"
+    },
+    {
+      "id": "feed_10h",
+      "tipo": "carrossel",
+      "hora": "10:00",
+      "legenda": "Cooler tradicional x CoolerBag: qual vai pro seu rolê? 🧊🎒\n\nColocamos lado a lado pra você decidir:\n\n😩 Cooler tradicional: peso nas mãos e braço cansado até a areia\n🎒 CoolerBag: vai nas costas e deixa as mãos livres\n👀 Visual: caixa grande x cara de mochila comum\n📱 Bolsos externos para celular e chaves, e laterais para a garrafinha\n\nSalva pra mostrar pra quem ainda carrega cooler 📌\n\nJá carregou cooler na areia? Sim 🙋 ou nunca 🙅? Responde com o emoji 👇\n\n👉 Link na bio\n\n#coolerbag #sportech #mochilatermica #praia #verao #maoslivres",
+      "slides": [
+        {
+          "layout": "capa",
+          "foto": "cooler_vs_coolerbag_praia",
+          "foco": "50%",
+          "titulo": "Cooler tradicional",
+          "destaque": "x CoolerBag 🎒",
+          "texto": "O comparativo pra salvar 📌"
+        },
+        {
+          "layout": "foto_tag",
+          "foto": "homem_cooler_pesado",
+          "foco": "22%",
+          "tag": "😩 COOLER TRADICIONAL",
+          "titulo": "Peso nas mãos",
+          "texto": "Braço cansado antes mesmo de chegar na areia."
+        },
+        {
+          "layout": "foto_tag",
+          "foto": "homem_praia_costas",
+          "foco": "5%",
+          "tag": "🎒 COOLERBAG",
+          "titulo": "Vai nas costas",
+          "texto": "Mãos livres para o guarda-sol, a cadeira e a canga."
+        },
+        {
+          "layout": "texto",
+          "fundo": "escuro",
+          "titulo": "No visual",
+          "destaque": "Cara de mochila 😎",
+          "texto": "Por fora, mochila comum. Por dentro, compartimento térmico para bebidas e alimentos."
+        },
+        {
+          "layout": "foto_tag",
+          "foto": "bolso_lateral_garrafa",
+          "tag": "📱 BOLSOS",
+          "titulo": "Tudo no lugar",
+          "texto": "Celular e chaves no bolso externo. Garrafinha no bolso lateral."
+        },
+        {
+          "layout": "cta",
+          "titulo": "Já carregou cooler na areia?",
+          "destaque": "Sim 🙋 ou nunca 🙅?"
+        }
+      ]
+    },
+    {
+      "id": "feed_17h",
+      "tipo": "post",
+      "hora": "17:00",
+      "layout": "post_foto",
+      "foto": "homem_mochila_sorrindo",
+      "foco": "20%",
+      "titulo": "Presente de Natal",
+      "destaque": "que vai pro rolê 🎁",
+      "texto": "Pra você 🙋 ou pra alguém 🎁? Responde com o emoji 👇",
+      "legenda": "Presente de Natal que vai pra todo rolê do verão 🎁\n\nA CoolerBag é aquele presente que sai da caixa direto pra praia, pro churrasco e pra piscina.\n\n🎒 Cara de mochila comum, vai nas costas\n🧊 Compartimento térmico para bebidas e alimentos\n🎨 3 cores: preta, azul-marinho e cinza\n🚚 Frete grátis para todo o Brasil\n\nÉ presente pra você 🙋 ou pra alguém 🎁? Responde com o emoji 👇\n\n👉 Link na bio, a partir de R$ 169,90\n\n#coolerbag #sportech #presentedenatal #natal #verao #mochilatermica"
+    },
+    {
+      "id": "feed_19h",
+      "tipo": "carrossel",
+      "hora": "19:00",
+      "legenda": "5 rolês de verão pra levar a CoolerBag ☀️\n\n1️⃣ Praia: mãos livres na areia\n2️⃣ Churrasco: bebidas geladas no compartimento térmico\n3️⃣ Trilha e camping: tudo nas costas, garrafinha no bolso lateral\n4️⃣ Dia de jogo: no estádio ou no sofá com a galera\n5️⃣ Viagem de carro: lanches fechados e bebidas geladas pra estrada\n\nSalva pra planejar o verão 📌\n\nQual é o seu rolê? Responde com o número 👇\n\n👉 Link na bio\n\n#coolerbag #sportech #verao #praia #churrasco #trilha #mochilatermica",
+      "slides": [
+        {
+          "layout": "capa",
+          "foto": "bebidas_gelo_close",
+          "foco": "50%",
+          "titulo": "5 rolês de verão",
+          "destaque": "pra levar a CoolerBag ☀️",
+          "texto": "Salva pra planejar o verão 📌"
+        },
+        {
+          "layout": "foto_numero",
+          "numero": 1,
+          "foto": "homem_praia_costas",
+          "foco": "5%",
+          "titulo": "Praia",
+          "texto": "Mochila nas costas e mãos livres pro guarda-sol e a cadeira."
+        },
+        {
+          "layout": "foto_numero",
+          "numero": 2,
+          "foto": "preta_limao_gelo",
+          "foco": "40%",
+          "titulo": "Churrasco",
+          "texto": "Bebidas geladas no compartimento térmico, longe da churrasqueira."
+        },
+        {
+          "layout": "foto_numero",
+          "numero": 3,
+          "foto": "bolso_lateral_garrafa",
+          "titulo": "Trilha e camping",
+          "texto": "Tudo nas costas e a garrafinha sempre à mão no bolso lateral."
+        },
+        {
+          "layout": "texto",
+          "fundo": "escuro",
+          "titulo": "4. Dia de jogo",
+          "destaque": "Estádio ou sofá ⚽",
+          "texto": "Bebidas geladas pra galera, do primeiro ao último minuto."
+        },
+        {
+          "layout": "texto",
+          "fundo": "claro",
+          "titulo": "5. Viagem de carro",
+          "destaque": "Pé na estrada 🚗",
+          "texto": "Lanches em embalagens fechadas e bebidas geladas pra viagem."
+        },
+        {
+          "layout": "cta",
+          "titulo": "Qual é o seu rolê?",
+          "destaque": "Responde com o número 👇"
+        }
+      ]
+    }
+  ]
+}

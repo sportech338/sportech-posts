@@ -1,0 +1,96 @@
+[
+  {
+    "id": "story_10h",
+    "tipo": "story",
+    "hora": "10:00",
+    "legenda": "",
+    "media": [
+      "https://raw.githubusercontent.com/sportech338/sportech-posts/main/posts/2026-12-10/story_10h.png"
+    ],
+    "arquivos": [
+      "story_10h.png"
+    ]
+  },
+  {
+    "id": "story_12h",
+    "tipo": "story",
+    "hora": "12:00",
+    "legenda": "",
+    "media": [
+      "https://raw.githubusercontent.com/sportech338/sportech-posts/main/posts/2026-12-10/story_12h.png"
+    ],
+    "arquivos": [
+      "story_12h.png"
+    ]
+  },
+  {
+    "id": "story_18h",
+    "tipo": "story",
+    "hora": "18:00",
+    "legenda": "",
+    "media": [
+      "https://raw.githubusercontent.com/sportech338/sportech-posts/main/posts/2026-12-10/story_18h.png"
+    ],
+    "arquivos": [
+      "story_18h.png"
+    ]
+  },
+  {
+    "id": "feed_10h",
+    "tipo": "carrossel",
+    "hora": "10:00",
+    "legenda": "Cooler tradicional x CoolerBag: qual vai pro seu rolê? 🧊🎒\n\nColocamos lado a lado pra você decidir:\n\n😩 Cooler tradicional: peso nas mãos e braço cansado até a areia\n🎒 CoolerBag: vai nas costas e deixa as mãos livres\n👀 Visual: caixa grande x cara de mochila comum\n📱 Bolsos externos para celular e chaves, e laterais para a garrafinha\n\nSalva pra mostrar pra quem ainda carrega cooler 📌\n\nJá carregou cooler na areia? Sim 🙋 ou nunca 🙅? Responde com o emoji 👇\n\n👉 Link na bio\n\n#coolerbag #sportech #mochilatermica #praia #verao #maoslivres",
+    "media": [
+      "https://raw.githubusercontent.com/sportech338/sportech-posts/main/posts/2026-12-10/feed_10h_1.png",
+      "https://raw.githubusercontent.com/sportech338/sportech-posts/main/posts/2026-12-10/feed_10h_2.png",
+      "https://raw.githubusercontent.com/sportech338/sportech-posts/main/posts/2026-12-10/feed_10h_3.png",
+      "https://raw.githubusercontent.com/sportech338/sportech-posts/main/posts/2026-12-10/feed_10h_4.png",
+      "https://raw.githubusercontent.com/sportech338/sportech-posts/main/posts/2026-12-10/feed_10h_5.png",
+      "https://raw.githubusercontent.com/sportech338/sportech-posts/main/posts/2026-12-10/feed_10h_6.png"
+    ],
+    "arquivos": [
+      "feed_10h_1.png",
+      "feed_10h_2.png",
+      "feed_10h_3.png",
+      "feed_10h_4.png",
+      "feed_10h_5.png",
+      "feed_10h_6.png"
+    ]
+  },
+  {
+    "id": "feed_17h",
+    "tipo": "post",
+    "hora": "17:00",
+    "legenda": "Presente de Natal que vai pra todo rolê do verão 🎁\n\nA CoolerBag é aquele presente que sai da caixa direto pra praia, pro churrasco e pra piscina.\n\n🎒 Cara de mochila comum, vai nas costas\n🧊 Compartimento térmico para bebidas e alimentos\n🎨 3 cores: preta, azul-marinho e cinza\n🚚 Frete grátis para todo o Brasil\n\nÉ presente pra você 🙋 ou pra alguém 🎁? Responde com o emoji 👇\n\n👉 Link na bio, a partir de R$ 169,90\n\n#coolerbag #sportech #presentedenatal #natal #verao #mochilatermica",
+    "media": [
+      "https://raw.githubusercontent.com/sportech338/sportech-posts/main/posts/2026-12-10/feed_17h.png"
+    ],
+    "arquivos": [
+      "feed_17h.png"
+    ]
+  },
+  {
+    "id": "feed_19h",
+    "tipo": "carrossel",
+    "hora": "19:00",
+    "legenda": "5 rolês de verão pra levar a CoolerBag ☀️\n\n1️⃣ Praia: mãos livres na areia\n2️⃣ Churrasco: bebidas geladas no compartimento térmico\n3️⃣ Trilha e camping: tudo nas costas, garrafinha no bolso lateral\n4️⃣ Dia de jogo: no estádio ou no sofá com a galera\n5️⃣ Viagem de carro: lanches fechados e bebidas geladas pra estrada\n\nSalva pra planejar o verão 📌\n\nQual é o seu rolê? Responde com o número 👇\n\n👉 Link na bio\n\n#coolerbag #sportech #verao #praia #churrasco #trilha #mochilatermica",
+    "media": [
+      "https://raw.githubusercontent.com/sportech338/sportech-posts/main/posts/2026-12-10/feed_19h_1.png",
+      "https://raw.githubusercontent.com/sportech338/sportech-posts/main/posts/2026-12-10/feed_19h_2.png",
+      "https://raw.githubusercontent.com/sportech338/sportech-posts/main/posts/2026-12-10/feed_19h_3.png",
+      "https://raw.githubusercontent.com/sportech338/sportech-posts/main/posts/2026-12-10/feed_19h_4.png",
+      "https://raw.githubusercontent.com/sportech338/sportech-posts/main/posts/2026-12-10/feed_19h_5.png",
+      "https://raw.githubusercontent.com/sportech338/sportech-posts/main/posts/2026-12-10/feed_19h_6.png",
+      "https://raw.githubusercontent.com/sportech338/sportech-posts/main/posts/2026-12-10/feed_19h_7.png"
+    ],
+    "arquivos": [
+      "feed_19h_1.png",
+      "feed_19h_2.png",
+      "feed_19h_3.png",
+      "feed_19h_4.png",
+      "feed_19h_5.png",
+      "feed_19h_6.png",
+      "feed_19h_7.png"
+    ]
+  }
+]
